@@ -2,7 +2,7 @@
 
 **A paper airplane lab you can carry in your pocket.** Pick your folds, watch a sheet of US Letter fold itself in 3D, throw it across a 50 ft room with real aerodynamics, then fold the real one step by step.
 
-**Play:** https://stewalexander-com.github.io/fold-and-fly/
+**Play:** https://stewalexander-com.github.io/Fold-and-Fly/
 
 Fold & Fly runs in the browser and installs as an app (PWA): on a phone, use *Add to Home Screen*. After the first visit it opens offline.
 
